@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baratimur Kopi | "slow living"</title>
+    <meta name="description" content="Baratimur Kopi - Kafe specialty di Malang yang mengusung filosofi slow living.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <h1 class="logo-text">Baratimur.</h1>
+            <div class="steam-container">
+                <div class="steam steam-1"></div>
+                <div class="steam steam-2"></div>
+                <div class="steam steam-3"></div>
+            </div>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Baratimur.</a>
+            <div class="nav-links">
+                <a href="#about">Tentang Kami</a>
+                <a href="#menu">Menu</a>
+                <a href="#experience">Pengalaman</a>
+                <a href="#gallery">Galeri</a>
+                <a href="#contact">Lokasi</a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle Menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <button class="close-menu"><i class="ph ph-x"></i></button>
+        <div class="mobile-links">
+            <a href="#about">Tentang Kami</a>
+            <a href="#menu">Menu</a>
+            <a href="#experience">Pengalaman</a>
+            <a href="#gallery">Galeri</a>
+            <a href="#contact">Lokasi</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg" style="background-image: url('assets/hero.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title reveal-text">Baratimur Kopi</h1>
+            <p class="hero-tagline reveal-text delay-1">"slow living"</p>
+            <div class="hero-actions reveal-fade delay-2">
+                <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+                <a href="#contact" class="btn btn-outline">Temukan Kami</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="mouse"><div class="wheel"></div></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container about-grid">
+            <div class="about-text reveal-up">
+                <h2 class="section-title">Filosofi Kami</h2>
+                <h3 class="about-quote">"Setiap tegukan adalah jeda dari hiruk pikuk"</h3>
+                <p class="about-desc">
+                    Terletak di jantung kota Malang, Baratimur Kopi hadir sebagai oase bagi Anda yang mencari ketenangan. Kami percaya pada konsep <em>slow living</em>, sebuah undangan untuk melambat, menikmati setiap proses, dan menghargai momen saat ini. Dengan sentuhan lokal Jawa yang modern dan artisanal, kami menyajikan lebih dari sekadar kopi, kami menyajikan waktu berkualitas.
+                </p>
+                
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">4.6<i class="ph-fill ph-star"></i></span>
+                        <span class="stat-label">Google Review</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">20+</span>
+                        <span class="stat-label">Varian Menu</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">Cozy</span>
+                        <span class="stat-label">Suasana</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-images reveal-up delay-1">
+                <div class="img-grid">
+                    <img src="assets/interior.png" alt="Baratimur Interior" class="img-large">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=800&auto=format&fit=crop" alt="Coffee Details" class="img-small">
+                    <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?q=80&w=800&auto=format&fit=crop" alt="Cafe Vibes" class="img-small">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu bg-light">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title text-center">Menu Unggulan</h2>
+                <p class="section-subtitle text-center">Kurasi rasa dari biji kopi pilihan dan resep artisanal</p>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-card reveal-up">
+                    <div class="menu-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=600&auto=format&fit=crop" alt="Filter Coffee">
+                        <span class="badge staff-pick">Staff Pick</span>
+                    </div>
+                    <div class="menu-info">
+                        <h4 class="menu-name">Filter Coffee</h4>
+                        <p class="menu-desc">Seduhan manual dengan biji kopi single origin pilihan nusantara.</p>
+                        <div class="menu-price">Rp 23.000</div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="menu-card reveal-up delay-1">
+                    <div class="menu-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?q=80&w=600&auto=format&fit=crop" alt="Aren Latte">
+                        <span class="badge best-seller">Best Seller</span>
+                    </div>
+                    <div class="menu-info">
+                        <h4 class="menu-name">Kopi Susu Baratimur</h4>
+                        <p class="menu-desc">Signature espresso dipadukan dengan susu dan gula aren premium.</p>
+                        <div class="menu-price">Rp 25.000</div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="menu-card reveal-up delay-2">
+                    <div class="menu-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1589396575653-c09c794ff6a6?q=80&w=600&auto=format&fit=crop" alt="Magic / Piccolo">
+                    </div>
+                    <div class="menu-info">
+                        <h4 class="menu-name">Magic / Piccolo</h4>
+                        <p class="menu-desc">Double ristretto dengan susu steamed tipis, intens dan creamy.</p>
+                        <div class="menu-price">Rp 28.000</div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="menu-card reveal-up">
+                    <div class="menu-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=600&auto=format&fit=crop" alt="Matcha Latte">
+                    </div>
+                    <div class="menu-info">
+                        <h4 class="menu-name">Artisan Matcha Latte</h4>
+                        <p class="menu-desc">Matcha otentik Jepang dengan profil rasa umami dan manis seimbang.</p>
+                        <div class="menu-price">Rp 30.000</div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 5 -->
+                <div class="menu-card reveal-up delay-1">
+                    <div class="menu-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1558137623-ce933996c730?q=80&w=600&auto=format&fit=crop" alt="Artisan Tea">
+                    </div>
+                    <div class="menu-info">
+                        <h4 class="menu-name">Kemangi Blossom Tea</h4>
+                        <p class="menu-desc">Teh seduh artisan dengan notes floral dan kesegaran kemangi lokal.</p>
+                        <div class="menu-price">Rp 26.000</div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6 -->
+                <div class="menu-card reveal-up delay-2">
+                    <div class="menu-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?q=80&w=600&auto=format&fit=crop" alt="Croissant">
+                    </div>
+                    <div class="menu-info">
+                        <h4 class="menu-name">Butter Croissant</h4>
+                        <p class="menu-desc">Pastry klasik Prancis yang renyah di luar dan lembut di dalam.</p>
+                        <div class="menu-price">Rp 22.000</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-action text-center reveal-up">
+                <a href="#" class="btn btn-outline">Lihat Menu Lengkap</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Facilities -->
+    <section id="experience" class="section facilities">
+        <div class="container">
+            <div class="fac-grid">
+                <div class="fac-content reveal-up">
+                    <h2 class="section-title">Fasilitas Kafe</h2>
+                    <p class="section-subtitle">Kenyamanan maksimal untuk produktivitas atau sekadar bersantai.</p>
+                    
+                    <ul class="fac-list">
+                        <li>
+                            <div class="fac-icon"><i class="ph ph-wifi-high"></i></div>
+                            <div class="fac-text">
+                                <h5>Free High-Speed WiFi</h5>
+                                <span>Koneksi stabil untuk WFC & nugas</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="fac-icon"><i class="ph ph-armchair"></i></div>
+                            <div class="fac-text">
+                                <h5>VIP Room (AC)</h5>
+                                <span>Ruang privat untuk meeting atau fokus</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="fac-icon"><i class="ph ph-car-profile"></i></div>
+                            <div class="fac-text">
+                                <h5>Parkir Memadai</h5>
+                                <span>Area parkir di sepanjang jalan depan kafe</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="fac-icon"><i class="ph ph-sun"></i></div>
+                            <div class="fac-text">
+                                <h5>Indoor & Outdoor Area</h5>
+                                <span>Pilihan area smoking dan non-smoking</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="fac-stats reveal-up delay-1">
+                    <div class="stat-card">
+                        <h4>Waktu Kunjungan</h4>
+                        <div class="avg-time">
+                            <i class="ph ph-clock"></i>
+                            <span>Rata-rata: <strong>1.5 - 4 Jam</strong></span>
+                        </div>
+                        <div class="chart-container">
+                            <h5>Jam Ramai Pengunjung</h5>
+                            <div class="bar-chart">
+                                <div class="bar-col"><div class="bar" style="height: 30%"></div><span>15</span></div>
+                                <div class="bar-col"><div class="bar" style="height: 45%"></div><span>17</span></div>
+                                <div class="bar-col"><div class="bar" style="height: 85%; background: var(--secondary)"></div><span>19</span></div>
+                                <div class="bar-col"><div class="bar" style="height: 100%; background: var(--primary)"></div><span>20</span></div>
+                                <div class="bar-col"><div class="bar" style="height: 70%"></div><span>21</span></div>
+                                <div class="bar-col"><div class="bar" style="height: 40%"></div><span>22</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="masonry-grid">
+            <div class="gallery-item reveal-up">
+                <img src="assets/interior.png" alt="Baratimur Atmosphere">
+                <div class="gallery-overlay">
+                    <span>Sudut Nyaman</span>
+                </div>
+            </div>
+            <div class="gallery-item reveal-up delay-1">
+                <img src="https://images.unsplash.com/photo-1521127474489-d524412fd439?q=80&w=800&auto=format&fit=crop" alt="Coffee Making">
+                <div class="gallery-overlay">
+                    <span>Manual Brew</span>
+                </div>
+            </div>
+            <div class="gallery-item reveal-up delay-2">
+                <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?q=80&w=800&auto=format&fit=crop" alt="Outdoor Area">
+                <div class="gallery-overlay">
+                    <span>Outdoor Vibe</span>
+                </div>
+            </div>
+            <div class="gallery-item reveal-up">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=800&auto=format&fit=crop" alt="Latte Art">
+                <div class="gallery-overlay">
+                    <span>Latte Art</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="reviews" class="section reviews bg-light">
+        <div class="container">
+            <div class="section-header reveal-up text-center">
+                <h2 class="section-title">Kata Mereka</h2>
+                <div class="google-rating">
+                    <span class="rating-number">4.6</span>
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star-half"></i>
+                    </div>
+                    <span class="rating-count">(747 ulasan Google)</span>
+                </div>
+            </div>
+
+            <div class="reviews-carousel reveal-up delay-1">
+                <div class="review-track">
+                    <!-- Review 1 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">A</div>
+                            <div class="reviewer-info">
+                                <h5>Andi Setiawan</h5>
+                                <div class="stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="review-body">"Tempatnya asik buat nugas, suasananya tenang. Parkir di sepanjang jalan depan kafe cukup luas. V60 nya mantap!"</p>
+                    </div>
+                    <!-- Review 2 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">D</div>
+                            <div class="reviewer-info">
+                                <h5>Dinda Rahma</h5>
+                                <div class="stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="review-body">"Ada VIP room ber-AC, pas banget kemarin buat meeting ringan sama teman-teman. Kopi susu Baratimur nya the best."</p>
+                    </div>
+                    <!-- Review 3 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-avatar">B</div>
+                            <div class="reviewer-info">
+                                <h5>Bagus Perkasa</h5>
+                                <div class="stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-regular ph-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="review-body">"Toilet aman dan terjaga kebersihannya. Estetikanya cakep banget buat foto-foto. Bakal balik lagi kesini."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="contact" class="section contact">
+        <div class="container contact-grid">
+            <div class="contact-info reveal-up">
+                <h2 class="section-title">Temukan Kami</h2>
+                <p class="contact-desc">Mampir dan nikmati secangkir kopi dengan nuansa ketenangan di tengah kota Malang.</p>
+                
+                <div class="info-list">
+                    <div class="info-item">
+                        <i class="ph ph-map-pin"></i>
+                        <div>
+                            <h5>Alamat</h5>
+                            <p>Jl. Songgoriti No.16, Lowokwaru,<br>Kota Malang, Jawa Timur 65141</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="ph ph-clock"></i>
+                        <div>
+                            <h5>Jam Operasional</h5>
+                            <p>Setiap Hari: 15.00 – Tutup</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="ph ph-phone"></i>
+                        <div>
+                            <h5>Kontak</h5>
+                            <p>0821-3752-3266</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-actions">
+                    <a href="https://wa.me/6282137523266" target="_blank" class="btn btn-whatsapp">
+                        <i class="ph ph-whatsapp-logo"></i> Hubungi via WhatsApp
+                    </a>
+                    <a href="https://www.instagram.com/baratimur.co/" target="_blank" class="btn btn-instagram">
+                        <i class="ph ph-instagram-logo"></i> @baratimur.co
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-map reveal-up delay-1">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.4239851722883!2d112.6163351!3d-7.9549301!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e78827fa6d306b3%3A0xc367d3cd2db0e263!2sBaratimur%20Kopi!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3 class="footer-logo">Baratimur.</h3>
+                <p class="footer-tagline">"slow living"</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="#about">Tentang Kami</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#experience">Pengalaman</a></li>
+                    <li><a href="#gallery">Galeri</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-social">
+                <h4>Ikuti Kami</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/baratimur.co/" target="_blank" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://wa.me/6282137523266" target="_blank" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Baratimur Kopi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
